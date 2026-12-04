@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Лабораторна робота №1</title>
+</head>
+
+<body>
+    <h1>Лабораторна робота №1</h1>
+    <h2>Варіант 4</h2>
+
+    <hr>
+
+    <p>
+        Загальна кількість перестановок з <i>n</i> елементів дорівнює
+        <b>добутку всіх цілих чисел</b> від <i>1</i> до <i>n</i>:<br>
+        P<sub>n</sub> = 1&bull;2&bull;3&bull;...&bull;(n-2)&bull;(n-1)&bull;n.
+    </p>
+
+    <hr>
+
+    <h3>Список дисциплін 3-го курсу</h3>
+    <dl>
+        <dt><b>ВебРозробка</b></dt>
+        <dd>HTML, CSS, JavaScript та PHP.</dd>
+        <dt><b>СПЗ</b></dt>
+        <dd>Windows PowerShell, Windows API, Drivers</dd>
+        <dt><b>Комп'ютерні мережі</b></dt>
+        <dd>Eigrp, VLAN та VTP, NAT та PAT</dd>
+    </dl>
+
+    <hr>
+
+    <h3>Фрагмент періодичної системи хімічних елементів</h3>
+    <table border="1">
+        <tr>
+            <th>Період</th>
+            <th>I</th>
+            <th>II</th>
+            <th>III</th>
+            <th>IV</th>
+            <th>V</th>
+            <th>VI</th>
+            <th>VII</th>
+            <th>VIII</th>
+        </tr>
+        <tr>
+            <th>1</th>
+            <td><b>H</b> (1)<br>Водень</td>
+            <td colspan="6"></td>
+            <td><b>He</b> (2)<br>Гелій</td>
+        </tr>
+        <tr>
+            <th>2</th>
+            <td><b>Li</b> (3)<br>Літій</td>
+            <td><b>Be</b> (4)<br>Берилій</td>
+            <td><b>B</b> (5)<br>Бор</td>
+            <td><b>C</b> (6)<br>Вуглець</td>
+            <td><b>N</b> (7)<br>Азот</td>
+            <td><b>O</b> (8)<br>Кисень</td>
+            <td><b>F</b> (9)<br>Фтор</td>
+            <td><b>Ne</b> (10)<br>Неон</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h3>Інформація про комплектуючі ПК</h3>
+    <form action="#" method="post">
+        <p>
+            <label for="type">Оберіть тип компонента:</label><br>
+            <select id="type" name="type">
+                <option value="cpu">Процесор</option>
+                <option value="gpu">Відеокарта</option>
+                <option value="mb">Материнська плата</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="brand">Виробник:</label><br>
+            <input type="text" id="brand" name="brand">
+        </p>
+
+        <p>
+            <label for="model">Модель:</label><br>
+            <input type="text" id="model" name="model">
+        </p>
+
+        <p>
+            Актуальність:<br>
+            <input type="radio" id="actual" name="status" value="actual" checked>
+            <label for="actual">Актуальна</label><br>
+            <input type="radio" id="outdated" name="status" value="outdated">
+            <label for="outdated">Застаріла</label>
+        </p>
+
+        <p>
+            Додатково:<br>
+            <input type="checkbox" id="warranty" name="options" value="warranty">
+            <label for="warranty">Є гарантія</label><br>
+            <input type="checkbox" id="box" name="options" value="box">
+            <label for="box">Залишилась коробка</label><br>
+            <input type="checkbox" id="no-repair" name="options" value="no-repair">
+            <label for="no-repair">Не ремонтувалось</label>
+        </p>
+
+        <p>
+            <label for="desc">Додатковий опис:</label><br>
+            <textarea id="desc" name="desc" rows="4" cols="35"></textarea>
+        </p>
+
+        <p>
+            <button type="submit">Відправити</button>
+            <button type="reset">Очистити</button>
+        </p>
+    </form>
+
+    <hr>
+
+    <h3>Карта зображень</h3>
+    <img src="banner.svg" alt="Навігація: Університет, Кафедра ЕОМ, Розклад" usemap="#navmap" width="450" height="150">
+    <map name="navmap">
+        <area shape="rect" coords="0,0,150,150" href="https://nure.ua/" alt="Сайт університету" target="_blank">
+        <area shape="rect" coords="150,0,300,150" href="https://dec.nure.ua/" alt="Сайт кафедри ЕОМ" target="_blank">
+        <area shape="rect" coords="300,0,450,150" href="https://cist.nure.ua/ias/app/tt/f?p=778:2:2581530028805536::NO" alt="Розклад занять" target="_blank">
+    </map>
+</body>
+</html>
